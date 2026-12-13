@@ -306,7 +306,14 @@
   $("#team").innerHTML = (SITE.team || []).map((m) => `
     <div class="member"><div class="arch">${m.photo ? `<img src="${esc(m.photo)}" alt="${esc(m.name)}">` : person}</div>
       <b>${esc(m.name)}</b><span>${esc(m.role)}</span>${m.placeholder ? `<span style="margin-top:0.35rem">${phTag("Placeholder")}</span>` : ""}</div>`).join("") +
-    firstCard(F.team, "in-team") + firstCard(F.advisor, "in-team");
+    firstCard(F.team, "in-team") + firstCard(F.advisor, "in-team") +
+    (SITE.partners || []).map((p) => `
+    <div class="partner-card">
+      <img src="${esc(p.logo)}" alt="${esc(p.name)} logo" loading="lazy">
+      <div><span class="partner-label">${esc(p.label || "Partner")}</span>
+        <b>${esc(p.name)}${p.short ? " (" + esc(p.short) + ")" : ""}</b>
+        ${p.text ? `<p>${esc(p.text)}</p>` : ""}</div>
+    </div>`).join("");
 
   // ---------- newsletter: opens the visitor's email app with a sign-up note to the founders ----------
   $("#signup").addEventListener("submit", (e) => {

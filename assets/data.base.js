@@ -73,6 +73,12 @@ window.SITE = {
     ],
   },
 
+  // Partner organisations, shown as cards next to "Join us" on the homepage. Logos live in assets/partners/.
+  partners: [
+    { name: "American Society for Preventive Cardiology", short: "ASPC", label: "In partnership with", logo: "assets/partners/aspc-logo.png",
+      text: "ASPC has joined us as a partner. Their logo is on every billboard design." },
+  ],
+
   // Team. Photos live in assets/team/.
   team: [
     { name: "Ramcharan Nagisetty", role: "Co-founder", photo: "assets/team/ramcharan.jpg?v=2" },

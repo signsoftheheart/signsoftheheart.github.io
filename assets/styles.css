@@ -695,3 +695,14 @@ button, input, select, textarea { font: inherit; color: inherit; }
 /* the download popup scrolls on small screens: paint the paper on the scrolling box itself so it scrolls with the content */
 .modal .poster { background: var(--poster-bg); clip-path: var(--clip, none); }
 .modal .poster::before { display: none; }
+
+/* partner card: sits under the founders and the "Join us" cards, full width */
+.team .partner-card {
+  grid-column: 1 / -1; display: flex; align-items: center; gap: clamp(1.2rem, 3vw, 2.4rem); flex-wrap: wrap;
+  border: 3px solid var(--artery); border-radius: 18px; padding: 1.4rem 1.6rem; background: #fff;
+}
+.partner-card img { width: min(300px, 100%); height: auto; flex: none; }
+.partner-card > div { display: grid; gap: 0.3rem; flex: 1 1 260px; }
+.partner-label { font-weight: 800; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--artery); }
+.partner-card b { font-family: var(--serif); font-size: var(--t-24); line-height: 1.15; }
+.partner-card p { margin: 0; color: var(--ink-soft); }
