@@ -1,4 +1,4 @@
-/* Billboards page (for partners): the 18 designs, the download form and "I put one up" reports. */
+/* Billboards page (for partners): the 25 designs, the download form and "I put one up" reports. */
 (function () {
   const { SITE, esc, store, save, onVisible, tearCards, mailto, reveal } = window.SOH;
   const $ = (s, r) => (r || document).querySelector(s);

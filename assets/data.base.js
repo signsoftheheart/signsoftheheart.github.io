@@ -30,7 +30,9 @@ window.SITE = {
   ],
 
   billboards: {
-    // 18 finished designs (3 per topic). image = preview, file = full-size 4800 x 1400 JPG, svg = vector for print shops.
+    // 25 finished designs: 17 on the six condition topics and 8 on prevention (topic "prevention" has no guide page).
+    // image = preview, file = full-size 4800 x 1400 JPG, svg = vector for print shops.
+    // Every design carries the "In partnership with ASPC" badge.
     templates: [
       { id: "hf-A", title: "Heart failure", design: "Design A", topic: "heart-failure", image: "assets/billboards/hf-A.jpg", file: "assets/billboards/hf-A-full.jpg", svg: "assets/billboards/hf-A.svg", alt: "Breathless on stairs? Check your heart." },
       { id: "hf-B", title: "Heart failure", design: "Design B", topic: "heart-failure", image: "assets/billboards/hf-B.jpg", file: "assets/billboards/hf-B-full.jpg", svg: "assets/billboards/hf-B.svg", alt: "Swollen ankles? Ask about heart failure." },
@@ -49,7 +51,14 @@ window.SITE = {
       { id: "cpr-C", title: "Hands-only CPR", design: "Design C", topic: "heart-attack-cpr", image: "assets/billboards/cpr-C.jpg", file: "assets/billboards/cpr-C-full.jpg", svg: "assets/billboards/cpr-C.svg", alt: "Start CPR before help arrives. CPR right away: 2–3× the chance of survival. Call 911. Push hard and fast." },
       { id: "stroke-A", title: "AFib and stroke", design: "Design A", topic: "afib-stroke", image: "assets/billboards/stroke-A.jpg", file: "assets/billboards/stroke-A-full.jpg", svg: "assets/billboards/stroke-A.svg", alt: "Spot a stroke: BE FAST. Balance, Eyes, Face, Arms, Speech, Time: call 911." },
       { id: "stroke-B", title: "AFib and stroke", design: "Design B", topic: "afib-stroke", image: "assets/billboards/stroke-B.jpg", file: "assets/billboards/stroke-B-full.jpg", svg: "assets/billboards/stroke-B.svg", alt: "Face drooping? Ask them to smile. Uneven? Call 911. Every minute counts." },
-      { id: "stroke-C", title: "AFib and stroke", design: "Design C", topic: "afib-stroke", image: "assets/billboards/stroke-C.jpg", file: "assets/billboards/stroke-C-full.jpg", svg: "assets/billboards/stroke-C.svg", alt: "Fluttering heartbeat? AFib can lead to stroke. See a doctor." },
+      { id: "prev-A", title: "Prevention", design: "Design A", topic: "prevention", image: "assets/billboards/prev-A.jpg", file: "assets/billboards/prev-A-full.jpg", svg: "assets/billboards/prev-A.svg", alt: "Stop it before it starts. 80% of early heart disease and strokes are preventable. Get your heart checked." },
+      { id: "prev-B", title: "Prevention", design: "Design B", topic: "prevention", image: "assets/billboards/prev-B.jpg", file: "assets/billboards/prev-B-full.jpg", svg: "assets/billboards/prev-B.svg", alt: "Do you know your numbers? Blood pressure, cholesterol, blood sugar. Three numbers. One checkup. Ask at your next checkup." },
+      { id: "prev-C", title: "Prevention", design: "Design C", topic: "prevention", image: "assets/billboards/prev-C.jpg", file: "assets/billboards/prev-C-full.jpg", svg: "assets/billboards/prev-C.svg", alt: "Still up at 2 a.m.? Your heart needs 7 hours of sleep. Go to bed." },
+      { id: "prev-D", title: "Prevention", design: "Design D", topic: "prevention", image: "assets/billboards/prev-D.jpg", file: "assets/billboards/prev-D-full.jpg", svg: "assets/billboards/prev-D.svg", alt: "The No. 1 killer in America? Heart disease. Book a heart check." },
+      { id: "prev-E", title: "Prevention", design: "Design E", topic: "prevention", image: "assets/billboards/prev-E.jpg", file: "assets/billboards/prev-E-full.jpg", svg: "assets/billboards/prev-E.svg", alt: "Heart attacks don’t always look like the movies. Jaw or back pain. Nausea. Short of breath. Call 911." },
+      { id: "prev-F", title: "Prevention", design: "Design F", topic: "prevention", image: "assets/billboards/prev-F.jpg", file: "assets/billboards/prev-F-full.jpg", svg: "assets/billboards/prev-F.svg", alt: "Most of your salt is already in the food. Check the label." },
+      { id: "prev-G", title: "Prevention", design: "Design G", topic: "prevention", image: "assets/billboards/prev-G.jpg", file: "assets/billboards/prev-G-full.jpg", svg: "assets/billboards/prev-G.svg", alt: "A brisk walk. 30 minutes. 5 days a week. It lowers your risk of heart disease." },
+      { id: "prev-H", title: "Prevention", design: "Design H", topic: "prevention", image: "assets/billboards/prev-H.jpg", file: "assets/billboards/prev-H-full.jpg", svg: "assets/billboards/prev-H.svg", alt: "Vaping hits your heart too. Nicotine raises your heart rate and blood pressure. Quit for your heart." },
     ],
     size: "48 × 14 ft billboard bulletin",
     // Every design also comes in these shapes, re-laid out for each one (not cropped).
